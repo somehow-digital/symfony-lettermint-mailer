@@ -85,7 +85,7 @@ it('includes reply-to, cc, bcc and custom headers in the payload', function () {
 
 	$email->getHeaders()->addTextHeader('X-Custom', 'abc');
 
-	$envelope = new Envelope(new Address('from@example.com'), [new Address('to@example.com')]);
+	$envelope = new Envelope(new Address('from@example.com'), [new Address('to@example.com'), new Address('cc@example.com'), new Address('bcc@example.com')]);
 
 	$this->client
 		->shouldReceive('request')
