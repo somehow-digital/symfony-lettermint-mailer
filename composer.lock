@@ -5735,16 +5735,16 @@
         },
         {
             "name": "symplify/easy-coding-standard",
-            "version": "13.3.28",
+            "version": "13.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ecsphp/ecs.git",
-                "reference": "ced6855dae5d666f49ed41f96add344d6e0ab938"
+                "reference": "b5d16699ff65d0ae5928360e92fbcc32a97f27a2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ecsphp/ecs/zipball/ced6855dae5d666f49ed41f96add344d6e0ab938",
-                "reference": "ced6855dae5d666f49ed41f96add344d6e0ab938",
+                "url": "https://api.github.com/repos/ecsphp/ecs/zipball/b5d16699ff65d0ae5928360e92fbcc32a97f27a2",
+                "reference": "b5d16699ff65d0ae5928360e92fbcc32a97f27a2",
                 "shasum": ""
             },
             "require": {
@@ -5777,10 +5777,10 @@
             ],
             "support": {
                 "issues": "https://github.com/ecsphp/ecs/issues",
-                "source": "https://github.com/ecsphp/ecs/tree/13.3.28"
+                "source": "https://github.com/ecsphp/ecs/tree/13.4.0"
             },
-            "time": "2026-12-22T15:07:40+00:00",
-            "published-time": "2026-12-22T15:07:47+00:00"
+            "time": "2026-12-30T11:55:44+00:00",
+            "published-time": "2026-12-30T12:04:33+00:00"
         },
         {
             "name": "ta-tikoma/phpunit-architecture-test",
